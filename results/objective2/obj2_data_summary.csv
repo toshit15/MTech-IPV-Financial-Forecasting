@@ -1,0 +1,5 @@
+asset,train_period_days,test_period_days,mean_return_pct,return_std_pct,skew,excess_kurtosis,worst_day_pct,best_day_pct,mean_GK_vol_pct,vol_autocorr_lag1,vol_autocorr_lag5,return_autocorr_lag1,GK_vol_COVID crash,GK_vol_2022 rate shock
+SPY,2013,2011,0.0518,1.0863,-0.5636,12.483,-11.5887,9.9863,0.6856,0.6641,0.4841,-0.1021,1.8391,1.0911
+TLT,2013,2011,0.0107,0.9509,-0.0303,3.4555,-6.9011,7.2503,0.5497,0.565,0.4624,-0.0379,1.0862,0.7982
+GLD,2013,2011,0.0319,0.9984,-0.5163,4.768,-9.1905,4.7874,0.562,0.3949,0.2912,-0.0148,0.8753,0.5593
+NSEI,1957,1972,0.0409,1.0437,-0.9098,13.6937,-13.9038,8.4003,0.7046,0.43,0.3608,0.0063,1.7516,0.7267

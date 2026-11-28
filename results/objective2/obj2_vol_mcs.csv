@@ -1,0 +1,33 @@
+asset,model,in_MCS_90
+SPY,Naive,False
+SPY,"GARCH(1,1)",False
+SPY,HAR-RV,True
+SPY,LSTM,False
+SPY,GRU,False
+SPY,GARCH-LSTM,False
+SPY,ModernTCN,False
+SPY,RA-GARCH-ModernTCN-SW (Proposed),False
+TLT,Naive,False
+TLT,"GARCH(1,1)",False
+TLT,HAR-RV,True
+TLT,LSTM,True
+TLT,GRU,True
+TLT,GARCH-LSTM,True
+TLT,ModernTCN,False
+TLT,RA-GARCH-ModernTCN-SW (Proposed),False
+GLD,Naive,False
+GLD,"GARCH(1,1)",False
+GLD,HAR-RV,True
+GLD,LSTM,False
+GLD,GRU,False
+GLD,GARCH-LSTM,False
+GLD,ModernTCN,False
+GLD,RA-GARCH-ModernTCN-SW (Proposed),False
+NSEI,Naive,False
+NSEI,"GARCH(1,1)",True
+NSEI,HAR-RV,True
+NSEI,LSTM,False
+NSEI,GRU,False
+NSEI,GARCH-LSTM,False
+NSEI,ModernTCN,False
+NSEI,RA-GARCH-ModernTCN-SW (Proposed),False

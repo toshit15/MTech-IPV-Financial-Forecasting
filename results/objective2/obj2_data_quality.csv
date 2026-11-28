@@ -1,0 +1,5 @@
+asset,rows,first,last,missing_values,duplicate_dates,non_positive,zero_range_days,bad_bars,gaps_over_5_days,largest_gap_days
+SPY,4024,2010-01-04,2025-12-31,0,0,0,0,2,0,5
+TLT,4024,2010-01-04,2025-12-31,0,0,0,0,3,0,5
+GLD,4024,2010-01-04,2025-12-31,0,0,0,0,0,0,5
+NSEI,3929,2010-01-04,2025-12-31,0,0,0,0,0,1,6
